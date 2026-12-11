@@ -412,3 +412,12 @@
 ### 降级路径
 
 无 Python 环境 / 无法执行命令 → 跳过记忆外置助手，走原「AI 直接读写 `novel_runtime.json`」路径，剧情不中断；账本 `novel_runtime.json` 格式未变，脚本可直接接管已有小说的账本；存档文件则以含机器快照者为可回填（脚本所写存档均含），手写旧存档需手工恢复。
+
+---
+
+## 四、Git 分支存档与多档独立记忆（推荐增强 · 按需加载）
+
+在具备本地 `git` 能力的环境中，推荐启用 **Git 分支存档机制**（完整规范见 `extended/git_save_memory.md`）：
+- **静态共享、动态隔离**：小说目录独立 `git init`，`main` 分支仅存放只读世界观与原著底稿，每个存档为独立 `save/{路线}-{档名}` 分支（需要多窗口并看时按需 `git worktree`），彻底解决单份全局 `meta/novel_runtime.json` 串档与读档丢 `assist` 的问题；
+- **因果账本与现场记忆**：每轮正式剧情推进结合 `novel.py record` + `meta/scene_memory.json`（现场退出态 + 人物知情表 + 物件归属）执行一次结构化 `git commit`（`turn:` / `milestone:` 分级）；
+- **对话分叉自动回切**：每轮剧情回复末尾附加 `🧬 存档点：{branch} @ {hash}` 尾缀；下轮开工时若检测到 `HEAD != 上轮 hash`，AI 自动从该 hash 派生新平行分支并恢复记忆，无缝衔接对话分叉。

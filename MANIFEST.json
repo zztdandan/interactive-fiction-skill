@@ -1,6 +1,6 @@
 {
   "version": "10.3.0",
-  "generated": "2026-10-18T06:48:44Z",
+  "generated": "2026-12-11T13:55:14Z",
   "root": "interactive-fiction",
   "files": {
     ".gitignore": {
@@ -54,8 +54,8 @@
       "role": "meta"
     },
     "SKILL.md": {
-      "sha256": "ea7c9d7de49bb01afd6f9df147343eb1b550f5c44b6048f48f86d2e39b3a14db",
-      "bytes": 30042,
+      "sha256": "3d938d1e2d305f8eb67e2651af6d6dd5bd9dbb17acb027712f8f49182ffdfb2e",
+      "bytes": 31220,
       "role": "runtime"
     },
     "VERSION": {
@@ -134,8 +134,8 @@
       "role": "runtime"
     },
     "extended/creation_world.md": {
-      "sha256": "31ed5101d243fa6519f452ffe0bcf9384b5ae8bffdcf568b3712303d63632450",
-      "bytes": 9735,
+      "sha256": "679b1e496fcae96b6173d29e0552fcb93fc7045c4d597ff3fb2f3aa70e041b70",
+      "bytes": 10048,
       "role": "runtime"
     },
     "extended/deep_character_creation.md": {
@@ -143,9 +143,14 @@
       "bytes": 9875,
       "role": "runtime"
     },
+    "extended/difficulty_system.md": {
+      "sha256": "49e91472c5b863441a2c3b1ed1ce2b38cefea6b14fcb8eb93d9c91fb08b86ce0",
+      "bytes": 4971,
+      "role": "runtime"
+    },
     "extended/distillation.md": {
-      "sha256": "b9e89595c03ef2ebff47daaedf256dafde669ece0e724ee6791b683b4c381dc9",
-      "bytes": 14076,
+      "sha256": "778ca45b80f1d48c022ea42fb03a061e1958dcaf291d1d183e222d060f77339a",
+      "bytes": 14667,
       "role": "runtime"
     },
     "extended/event_behaviors.md": {
@@ -158,9 +163,14 @@
       "bytes": 15449,
       "role": "runtime"
     },
+    "extended/git_save_memory.md": {
+      "sha256": "804af3adf363cb3e5620d70f08e48eb129354b71210ef3ff12cda2ea6d97bb04",
+      "bytes": 8086,
+      "role": "runtime"
+    },
     "extended/route_system.md": {
-      "sha256": "d6d5cdac2f7f1e17dd42146f6bb43caa693a40a8091f00dbc8f928c11cfeef4e",
-      "bytes": 33500,
+      "sha256": "3ffdc614fd2ae074a9a0a7d422eda22d33d3a1855f6f019c8fb04102ac5634b8",
+      "bytes": 34535,
       "role": "runtime"
     },
     "extended/side_chars.md": {
@@ -169,8 +179,8 @@
       "role": "runtime"
     },
     "extended/storage_runtime.md": {
-      "sha256": "0526644287fd7ca439ef5c0f7f0a5af8e7e1c3259be87d5b2224598b9efeb907",
-      "bytes": 24066,
+      "sha256": "e50a7631f99013c6ebfeed05ab4592c8468bba28873c30d0b850f8e0636b3e9f",
+      "bytes": 25101,
       "role": "runtime"
     },
     "extended/subagent_mode.md": {
@@ -199,8 +209,8 @@
       "role": "runtime"
     },
     "modes/mainline.md": {
-      "sha256": "92d161625996bb95dcf455ba4f8cef40808e9b459fd7ede58cdba4d9a088fc5e",
-      "bytes": 908,
+      "sha256": "4d04783a123fe19dc01b19ca7cd039338ec3d968af9b1ff64f78ff58cbd44179",
+      "bytes": 1269,
       "role": "runtime"
     },
     "modes/shuangwen.md": {
