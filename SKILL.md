@@ -41,6 +41,7 @@ metadata:
 **落笔前预判（生成前确认，避免写完才发现）**：
 □ 迷你状态条 │ 选项位已留（五选项或合规降级变体）│ 本轮字数区间已按场景类型选定
 □ 转折预算 ≤1 次 │ 收尾落点＝情势转折点或自然收束处，不闭环整个场景事件
+□ 动态难度（非爽文模式）：已核对 `difficulty_and_mechanics.md` 与当前存档动态指标（≥2 项隐式追踪），确认无即死/爆雷/阶段阈值漏判
 □ 记忆外置：开工 brief 已取（无脚本环境跳过）
 
 **输出后核对（逐行看一遍，发现即当场修）**：
@@ -72,6 +73,7 @@ metadata:
 | 酒馆卡导入（SillyTavern / Tavo / Chub 卡） | `extended/tavern_import.md` |
 | 开局路线 / 路线冲突 / 进度查询 | `extended/route_system.md` |
 | 创世世界观 / 角色创建 | `extended/creation_world.md` |
+| 动态难度 / 隐式数值与反最优解规则 | `extended/difficulty_system.md` |
 | 角色卡（弹出/修改/深度创建/短篇） | `extended/character_card.md` / `extended/deep_character_creation.md` |
 | 情感场景参考资料 | `references/emotion-escalation-motifs.md` / `references/intimate-character-voice.md` |
 | 正文写作指导 / 新角色外貌描写（进入新章节首轮、用户要求提升文笔或展开描写时） | `references/writing_guide.md` / `references/appearance.md` |
@@ -225,7 +227,7 @@ AI 根据语义自动区分指令与自由行动。若输入兼具指令与自�
 
 每段剧情末尾提供 **A/B/C/D/E** 五选项（或合规降级变体），全部以**当前选定视角**的人称表述：
 
-- **A/B/C 选项**：覆盖不同策略方向（激进/稳健/迂回等）
+- **A/B/C 选项**：覆盖不同策略方向（激进/稳健/迂回等）。**非爽文模式下**须遵循 `extended/difficulty_system.md`：按当前局势与隐式指标收窄选择面、不提供零代价最优解、选项文案不明示具体数值代价（仅提示大致逻辑风险），全程仅走预设项最高评价锁定 `A-`
 - **D 选项（主控角色性格推理）**：主控角色 = 当前视角下的主角。基于当前已蒸馏/设定的**主控角色**性格，推断其在当前情境下最可能做出的反应与行为。**只推断主控角色的反应与行为**
 - **E 选项（锚点预告·快进）**：以三级遮蔽级别预告快进目标，让用户有决策依据但不剧透
 

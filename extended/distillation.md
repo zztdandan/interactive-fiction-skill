@@ -97,6 +97,8 @@ Phase 2 提取完成后，对五个维度逐一标注**充足度**：
 
 输出 `output/characters/<slug>/` 目录，含：SKILL.md（入口，<100行）、profile.md、personality.md、interaction.md、memory.md、relations.md、conflicts.md（如有）、manifest.json。（蒸馏中间产物，最终落盘后迁移至 {存储根}/ 正式路径）
 
+> **作品级难度基准同步生成（必守）**：任何作品蒸馏完成并落盘为可游玩小说时，**必须按 `extended/difficulty_system.md` 同步生成 `{存储根}/{小说名}/worldbuilding/difficulty_and_mechanics.md`**，内置 `≥ 2` 个贴合原著矛盾的隐式指标槽、阶段性人物/剧情影响及硬性败局条件（单局存档游玩时可根据实际剧情动态增、删、修改；爽文模式开局豁免）。
+
 ### Phase 5：告知用户
 
 生成完成后，AI 先输出**轻量角色卡**（即时展示，省 token）：
@@ -217,6 +219,7 @@ A. 继续下一场景  B. 展开完整对话  C. 跳过剩余，AI批量判定
 - [ ] 扮演测试执行并通过（≥70%）
 - [ ] 质量评分 ≥ 0.60
 - [ ] `manifest.json` 包含完整元数据
+- [ ] 已同步生成 `{存储根}/{小说名}/worldbuilding/difficulty_and_mechanics.md`（含 `≥ 2` 个隐式指标槽与阶段影响）
 
 ---
 
